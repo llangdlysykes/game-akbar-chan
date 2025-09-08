@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Game Kencan</title>
+<style>
+  body {
+    font-family: sans-serif;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  h1 { color: #f59e0b; }
+  #character {
+    max-width: 80%;
+    border: 3px solid #f59e0b;
+    border-radius: 15px;
+    margin: 20px 0;
+  }
+  .choice-btn {
+    background: #1f2937;
+    color: #f59e0b;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .choice-btn:hover {
+    background: #f59e0b;
+    color: #1f2937;
+  }
+</style>
+</head>
+<body>
+
+<h1>Mini Game ketemu cewe bohay</h1>
+<img id="character" src="Media_231022_230713.gif" alt="Character">
+<p id="story">Kamu bertemu seorang karakter misterius di taman. Apa yang kamu lakukan?</p>
+
+<button class="choice-btn" onclick="choose(1)">Senyum padanya</button>
+<button class="choice-btn" onclick="choose(2)">Abaikan dia</button>
+<button class="choice-btn" onclick="choose(3)">buka celana nya</button>
+<button class="choice-btn" onclick="choose (4)">lepas rambut nya</button>
+</button>
+
+<script>
+  const storyText = document.getElementById('story');
+  const characterImg = document.getElementById('character');
+
+  function choose(option) {
+    if(option === 1) {
+      storyText.innerText = "Dia tersenyum kembali dan mengajakmu ngobrol. Kamu mulai merasa nyaman!";
+      characterImg.src = "Picsart_25-08-29_20-12-36-157.jpg"; // gambar karakter berubah
+    } else if(option === 2) {
+      storyText.innerText = "Dia terlihat kecewa dan pergi meninggalkanmu. Kamu merasa menyesal...";
+      characterImg.src = "Picsart_25-08-29_20-12-51-653.jpg";
+    } else if(option === 3) {
+      storyText.innerText = "dia senang banget kamu buka celana nya.....awww🥵💋💞";
+      characterImg.src = "Picsart_25-09-08_08-54-28-421.png"
+    } else if(option === 4) {
+      storyText.innerText = "kamu kaget...ternyata di cowok..akbarr!!!😱😡";
+      characterImg.src = "Picsart_25-09-08_08-57-22-487.jpg"
+  
+    }
+  }
+</script>
+
+</body>
+</html>
